@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#f7d6a0">
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <title>Little Garden � A small journey</title>
+  <title>Little Garden · A small journey</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="config.js"></script>
   <script defer src="game.js"></script>
@@ -15,16 +15,16 @@
     <canvas id="world" aria-label="Taman tiga dimensi saat matahari terbenam"></canvas>
     <div class="grain" aria-hidden="true"></div>
     <header class="topbar">
-      <div class="wordmark"><span class="paw">?</span> little garden</div>
+      <div class="wordmark"><span class="paw">✦</span> little garden</div>
       <div class="top-actions">
-        <button id="soundBtn" class="round-icon" aria-label="Nyalakan suara taman" title="Suara taman"><span id="soundIcon"></span><span id="soundText">Off</span></button>
-        <button id="restartBtn" class="round-icon" aria-label="Mulai ulang" title="Mulai ulang">?</button>
+        <button id="soundBtn" class="round-icon" aria-label="Nyalakan suara taman" title="Suara taman"><span id="soundIcon">♪</span><span id="soundText">Off</span></button>
+        <button id="restartBtn" class="round-icon" aria-label="Mulai ulang" title="Mulai ulang">↻</button>
       </div>
     </header>
 
     <section id="welcome" class="welcome-layer screen" aria-labelledby="welcomeTitle">
       <div class="welcome-card">
-        <p class="eyebrow"><span class="tiny-leaf">?</span> A little surprise</p>
+        <p class="eyebrow"><span class="tiny-leaf">✧</span> A little surprise</p>
         <h1 id="welcomeTitle">A Little<br><em>Garden.</em></h1>
         <p class="intro" id="welcomeText"></p>
         <div class="divider"></div>
@@ -37,9 +37,9 @@
             <button class="color-option" data-color="gray" aria-pressed="false"><span class="swatch gray"> </span>Abu</button>
           </div>
         </div>
-        <button id="startBtn" class="primary">Mulai perjalanan <span></span></button>
-        <button id="continueBtn" class="text-btn hidden">Lanjutkan perjalanan tersimpan </button>
-        <p class="quiet">Santai saja. Taman ini menunggu kamu. ??</p>
+        <button id="startBtn" class="primary">Mulai perjalanan <span>→</span></button>
+        <button id="continueBtn" class="text-btn hidden">Lanjutkan perjalanan tersimpan →</button>
+        <p class="quiet">Santai saja. Taman ini menunggu kamu. 🐾</p>
       </div>
       <div class="preview-caption">Sore yang tenang, seekor teman kecil.</div>
     </section>
@@ -51,27 +51,27 @@
           <span class="step" data-step="0">1</span><i></i>
           <span class="step" data-step="1">2</span><i></i>
           <span class="step" data-step="2">3</span><i></i>
-          <span class="step letter-step">?</span>
+          <span class="step letter-step">✉</span>
         </div>
         <p id="questText">Ikuti jejak kaki menuju pesan pertama.</p>
       </div>
-      <div id="hint" class="hint">W /  maju &nbsp; � &nbsp; S /  mundur &nbsp; � &nbsp; A/D atau / bergeser</div>
+      <div id="hint" class="hint">W / ↑ maju &nbsp; · &nbsp; S / ↓ mundur &nbsp; · &nbsp; A/D atau ←/→ bergeser</div>
       <div class="control-pad" aria-label="Kontrol gerak">
-        <button data-move="forward" aria-label="Maju" class="direction up"></button>
-        <button data-move="left" aria-label="Ke kiri" class="direction left"></button>
-        <button data-move="back" aria-label="Mundur" class="direction down"></button>
-        <button data-move="right" aria-label="Ke kanan" class="direction right"></button>
+        <button data-move="forward" aria-label="Maju" class="direction up">↑</button>
+        <button data-move="left" aria-label="Ke kiri" class="direction left">←</button>
+        <button data-move="back" aria-label="Mundur" class="direction down">↓</button>
+        <button data-move="right" aria-label="Ke kanan" class="direction right">→</button>
       </div>
-      <button id="walkBtn" class="walk-action">Ikuti jalan <span></span></button>
+      <button id="walkBtn" class="walk-action">Ikuti jalan <span>↑</span></button>
     </section>
 
     <section id="messageModal" class="overlay screen hidden" aria-modal="true" role="dialog" aria-labelledby="messageTitle">
       <article class="paper message-card">
-        <div class="paper-decoration" aria-hidden="true">?</div>
+        <div class="paper-decoration" aria-hidden="true">❀</div>
         <p class="eyebrow" id="messageLabel">Pesan 1 dari 3</p>
         <h2 id="messageTitle"></h2>
         <div id="messageBody" class="paper-prose"></div>
-        <button id="messageNext" class="primary">Lanjutkan <span></span></button>
+        <button id="messageNext" class="primary">Lanjutkan <span>→</span></button>
       </article>
     </section>
 
@@ -83,10 +83,10 @@
         <div class="envelope-stage">
           <div id="envelope" class="envelope" role="button" tabindex="0" aria-label="Cakar surat. Usap permukaan surat atau tekan Spasi dan Enter.">
             <div class="envelope-back"></div>
-            <div class="letter-inside"><span>?</span><strong>For you</strong></div>
+            <div class="letter-inside"><span>✧</span><strong>For you</strong></div>
             <div class="envelope-fold"></div>
             <div class="envelope-flap"></div>
-            <div class="seal">?</div>
+            <div class="seal">✿</div>
             <div id="scratchMarks" class="scratch-marks" aria-hidden="true"></div>
           </div>
           <span class="cat-paw left-paw" aria-hidden="true"><i></i><i></i><i></i><b></b></span>
@@ -99,14 +99,14 @@
 
     <section id="invitationModal" class="overlay screen hidden" aria-modal="true" role="dialog" aria-labelledby="invitationTitle">
       <article class="paper invitation-card">
-        <div class="invitation-ornament" aria-hidden="true">? <span>?</span> ?</div>
+        <div class="invitation-ornament" aria-hidden="true">✦ <span>❀</span> ✦</div>
         <p class="eyebrow">A little invitation</p>
         <h2 id="invitationTitle"></h2>
         <div id="invitationBody" class="paper-prose"></div>
         <p id="invitationSign" class="signature"></p>
         <div class="answer-buttons">
-          <a id="yesLink" class="primary" target="_blank" rel="noopener noreferrer">Aku bisa ?? <span>?</span></a>
-          <a id="noLink" class="secondary" target="_blank" rel="noopener noreferrer">Maaf, aku belum bisa <span>?</span></a>
+          <a id="yesLink" class="primary" target="_blank" rel="noopener noreferrer">Aku bisa 🐾 <span>↗</span></a>
+          <a id="noLink" class="secondary" target="_blank" rel="noopener noreferrer">Maaf, aku belum bisa <span>↗</span></a>
         </div>
         <p class="quiet">Tidak ada jawaban yang salah. Pilih yang membuatmu nyaman.</p>
       </article>
@@ -124,4 +124,3 @@
   </main>
 </body>
 </html>
-
