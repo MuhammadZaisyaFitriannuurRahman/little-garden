@@ -112,6 +112,28 @@
       </article>
     </section>
 
+    <section id="developerScene" class="developer-scene screen hidden" aria-labelledby="developerGreeting">
+      <article class="developer-dialogue">
+        <p class="developer-name"><span aria-hidden="true">✦</span> <span id="developerName"></span> <small>· developer</small></p>
+        <h2 id="developerGreeting"></h2>
+        <p id="developerIntro"></p>
+        <button id="openDeveloperLetter" class="primary">Buka surat <span aria-hidden="true">✉</span></button>
+        <button id="continueToEnvelope" class="secondary hidden">Lanjutkan perjalanan <span aria-hidden="true">→</span></button>
+      </article>
+    </section>
+
+    <section id="developerLetterModal" class="developer-letter-overlay screen hidden" role="dialog" aria-modal="true" aria-labelledby="developerLetterTitle">
+      <article class="developer-letter-card">
+        <header class="developer-letter-header">
+          <div><p class="eyebrow">A letter for you</p><h2 id="developerLetterTitle"></h2></div>
+          <button id="closeDeveloperLetter" class="letter-close" aria-label="Tutup surat dan kembali ke developer">Tutup <span aria-hidden="true">×</span></button>
+        </header>
+        <div class="letter-progress" aria-hidden="true"><div id="letterProgress"></div></div>
+        <div id="developerLetterBody" class="developer-letter-body" tabindex="0" role="region" aria-label="Isi surat panjang, dapat digulir"></div>
+        <footer class="developer-letter-footer"><span id="letterScrollHint" aria-live="off">Gulir untuk membaca sampai akhir ↓</span><button id="backFromLetter" class="text-btn">Kembali</button></footer>
+      </article>
+    </section>
+
     <section id="restartModal" class="overlay screen hidden" aria-modal="true" role="dialog" aria-labelledby="restartTitle">
       <article class="paper confirm-card">
         <h2 id="restartTitle">Kembali ke awal?</h2>
